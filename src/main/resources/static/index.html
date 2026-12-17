@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Student Manager</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><main><header><p class="eyebrow">STUDENT MANAGEMENT / FETCH API</p><h1>Student records</h1><p>Add and manage students without reloading the page.</p></header>
+<section><h2>Add student</h2><form id="student-form"><label>Name<input name="name" required maxlength="100" placeholder="Student name"></label><label>Email<input name="email" type="email" required maxlength="150" placeholder="student@example.com"></label><label>Course<input name="course" required maxlength="100" placeholder="EXTC"></label><button type="submit" id="add-button">Add student</button></form></section>
+<p id="feedback" role="status" aria-live="polite"></p>
+<section><div class="heading"><h2>All students <span id="count"></span></h2><button id="refresh" class="secondary">Refresh</button></div><div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Course</th><th>Action</th></tr></thead><tbody id="items"></tbody></table></div></section></main></body></html>
